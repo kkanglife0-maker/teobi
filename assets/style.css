@@ -27,3 +27,6 @@ ol,ul{list-style:none;padding:0}
 @media(prefers-reduced-motion:reduce){.cta{transition:none}}
 .notes{margin-top:16px;padding:20px;border-radius:16px;background:#f3f4f6}
 .notes li+li{margin-top:12px}
+.buy{display:grid;place-items:center;height:54px;margin-top:16px;border-radius:14px;background:#0047a0;color:#fff;font:700 18px Pretendard,sans-serif;text-decoration:none}
+.buy:active{background:#003a85}
+.ad{margin-top:10px;color:#4e5968;font-size:14px}
