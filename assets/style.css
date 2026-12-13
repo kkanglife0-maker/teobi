@@ -1,0 +1,29 @@
+@font-face{font-family:Pretendard;src:url(bold.woff2) format("woff2");font-weight:600 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{font:500 17px/1.5 -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:#111;background:#fff;word-break:keep-all;-webkit-text-size-adjust:100%}
+header,main{max-width:480px;margin:auto;padding:0 20px}
+header{height:56px;display:flex;align-items:center;color:#111;font:700 19px Pretendard,sans-serif}
+main{padding-bottom:120px}
+h1,h2{font-family:Pretendard,sans-serif;font-weight:700;letter-spacing:-.02em}
+h1{font-size:26px;line-height:1.35;margin-top:12px}
+h2{font-size:20px;margin-top:40px}
+.lead,.sub{color:#4e5968;margin-top:8px}
+video{display:block;width:100%;height:auto;margin-top:24px;border-radius:16px;border:1px solid #e5e8eb;background:#fff;scroll-margin-top:12px}
+ol,ul{list-style:none;padding:0}
+.steps{margin:12px -12px 0}
+.steps button,.steps a{display:flex;gap:16px;align-items:center;width:100%;min-height:60px;padding:12px;border:0;border-radius:12px;background:none;color:inherit;font:inherit;text-align:left;text-decoration:none;cursor:pointer}
+.steps b{flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:8px;background:#e8f0fa;color:#0047a0;font-family:Pretendard,sans-serif}
+.steps span{flex:1}
+.steps time{flex:none;padding:3px 8px;border-radius:6px;background:#f3f4f6;color:#4e5968;font-size:14px;font-variant-numeric:tabular-nums}
+[aria-current] time{background:#fff}
+.steps button:active,.steps a:active,[aria-current]{background:#f3f4f6!important}
+[aria-current] b{background:#0047a0;color:#fff}
+@media(hover:hover){.steps button:hover,.steps a:hover{background:#f3f4f6}}
+:focus-visible{outline:3px solid #0047a0;outline-offset:2px}
+.cta{position:fixed;inset:auto 0 0;padding:28px 20px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(#fff0,#fff 28px);transition:opacity .2s,visibility .2s}
+.cta.off{opacity:0;visibility:hidden}
+.cta button{display:block;width:100%;max-width:440px;height:54px;margin:auto;border:0;border-radius:14px;background:#0047a0;color:#fff;font:700 18px Pretendard,sans-serif;cursor:pointer}
+.cta button:active{background:#003a85}
+@media(prefers-reduced-motion:reduce){.cta{transition:none}}
+.notes{margin-top:16px;padding:20px;border-radius:16px;background:#f3f4f6}
+.notes li+li{margin-top:12px}

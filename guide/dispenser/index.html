@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>싱크대 디스펜서 설치 방법 | TEOBI</title>
+<meta name="description" content="TEOBI 싱크대 디스펜서 설치 영상과 8단계 설치 순서">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><strong>TEOBI</strong></header>
+<main>
+<h1>싱크대 디스펜서<br>설치 방법</h1>
+<p class="lead">1분 영상이에요. 소리 없이 봐도 돼요.</p>
+<video id="v" src="install.mp4" poster="poster.jpg" width="720" height="1198" controls muted playsinline preload="metadata" aria-label="싱크대 디스펜서 설치 영상"></video>
+<h2>순서별로 보기</h2>
+<p class="sub">누르면 그 장면부터 재생돼요.</p>
+<ol class="steps">
+<li><button data-t="0"><b>1</b><span>물에 담근 상태에서 펌프를 여러 번 누르세요</span><time>0:00</time></button></li>
+<li><button data-t="3.6"><b>2</b><span>고정 너트를 빼고, 본체를 설치 구멍에 넣으세요</span><time>0:03</time></button></li>
+<li><button data-t="14.2"><b>3</b><span>싱크대 아래에서 고정 너트를 조여 주세요</span><time>0:14</time></button></li>
+<li><button data-t="24.1"><b>4</b><span>펌프 헤드와 내부 펌프를 위로 뽑아 주세요</span><time>0:24</time></button></li>
+<li><button data-t="27.6"><b>5</b><span>연장 호스를 본체 아래에서 위로 통과시키세요</span><time>0:27</time></button></li>
+<li><button data-t="31.3"><b>6</b><span>내부 펌프와 연장 호스를 연결하세요</span><time>0:31</time></button></li>
+<li><button data-t="37.5"><b>7</b><span>호스 끝을 깨끗한 물에 담가 주세요</span><time>0:37</time></button></li>
+<li><button data-t="41.6"><b>8</b><span>펌프를 눌러 물이 나오면 호스 끝을 세제통에 넣으세요</span><time>0:41</time></button></li>
+</ol>
+<h2>꼭 확인하세요</h2>
+<ul class="notes">
+<li>연장 호스를 임의로 자르지 마세요.</li>
+<li>호스 중간의 역류 방지 밸브는 분해하지 마세요.</li>
+<li>펌프는 1초에 한 번씩 천천히 눌러 주세요.</li>
+</ul>
+</main>
+<div class="cta off"><button id="c">설치 영상 보기</button></div>
+<script>
+const v=document.getElementById('v'),b=[...document.querySelectorAll('[data-t]')];
+const show=()=>{v.play();v.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})};
+b.forEach(x=>x.onclick=()=>{v.currentTime=+x.dataset.t;show()});
+c.onclick=show;
+new IntersectionObserver(([e])=>c.parentNode.classList.toggle('off',e.isIntersecting),{threshold:.2}).observe(v);
+v.ontimeupdate=()=>{if(v.paused&&!v.currentTime)return;const i=b.findLastIndex(x=>+x.dataset.t<=v.currentTime+.05);b.forEach((x,k)=>k===i?x.setAttribute('aria-current','step'):x.removeAttribute('aria-current'))};
+</script>
+</body>
+</html>
